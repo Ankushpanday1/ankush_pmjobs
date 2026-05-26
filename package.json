@@ -1,0 +1,13 @@
+{
+  "name": "pm-job-board",
+  "version": "1.0.0",
+  "description": "Premium Job Board for Product Managers",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve -l 3000",
+    "start": "npx -y serve -l 3000"
+  },
+  "keywords": [],
+  "author": "PMWorld",
+  "license": "ISC"
+}
